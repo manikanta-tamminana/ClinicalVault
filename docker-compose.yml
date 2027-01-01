@@ -1,0 +1,17 @@
+services:
+  clinicalvault:
+    build: .
+    image: clinicalvault:local
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      CLINICALVAULT_DB: /data/clinicalvault.sqlite3
+      CLINICALVAULT_HMAC_KEY: ${CLINICALVAULT_HMAC_KEY:?Set a disposable or local secret of at least 32 characters}
+    volumes:
+      - ${DATA_DIR:?Set DATA_DIR to the four-file input folder}:/input:ro
+      - clinicalvault-data:/data
+    command: ["sh", "-c", "python -m clinicalvault.cli ingest-data --data-dir /input --database /data/clinicalvault.sqlite3 && uvicorn clinicalvault.api.app:app --host 0.0.0.0 --port 8000"]
+    restart: unless-stopped
+
+volumes:
+  clinicalvault-data:

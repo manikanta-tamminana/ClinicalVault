@@ -1,0 +1,7 @@
+{
+  "source_profile": "Coherent Data Set supplied local CSV",
+  "policy": "RxNorm codes observed with metformin description are explicit mappings. The word-boundary fallback allows compatible folders with other source-verified metformin formulations; review every mapped description before a full-data release.",
+  "rxnorm_to_generic": {
+    "860975": "metformin"
+  }
+}

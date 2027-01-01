@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>ClinicalVault · Cohort research</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#top" aria-label="ClinicalVault home"><span class="mark" aria-hidden="true">CV</span><span>ClinicalVault</span></a><span class="local-badge"><span class="dot"></span>Local workspace · synthetic data</span></header>
+    <section class="hero" id="top"><p class="eyebrow">PRIVACY-AWARE COHORT ANALYTICS</p><h1>Research with the<br><em>right guardrails.</em></h1><p class="intro">Explore a carefully defined clinical cohort through aggregate results. Patient records stay in your local data store.</p></section>
+    <section class="card query-card" aria-labelledby="question-title"><div class="card-heading"><div><p class="eyebrow">CANONICAL RESEARCH QUESTION</p><h2 id="question-title">Metformin and HbA1c</h2></div><span class="step">01 / 01</span></div><p class="question">How many patients were 18 or older at their first metformin date, had type 2 diabetes, and later recorded HbA1c above 5.7%?</p><div class="criteria" aria-label="Cohort criteria"><span>SNOMED 44054006</span><span>LOINC 4548-4 · &gt; 5.7%</span><span>Later calendar day</span><span>Distinct patients</span></div><div class="actions"><button id="run-query" type="button">Run cohort query <span aria-hidden="true">→</span></button><span class="privacy-note">Counts under 10 are withheld.</span></div><div id="result" class="result" role="status" aria-live="polite" hidden></div></section>
+    <section class="card builder-card" aria-labelledby="builder-title">
+      <div class="card-heading"><div><p class="eyebrow">CONSTRAINED AGGREGATE QUERY</p><h2 id="builder-title">Build a cohort</h2></div><span class="step">CODE CATALOG</span></div>
+      <p class="builder-copy">Combine diagnosis, medication, and numeric lab criteria. Every selected filter applies to the same distinct-patient cohort. Unsupported codes and units are refused.</p>
+      <form id="cohort-form" novalidate>
+        <div class="filter-grid">
+          <label for="diagnosis-filter">Diagnosis code <span>optional</span><select id="diagnosis-filter"><option value="">Any diagnosis</option></select></label>
+          <label for="drug-filter">Medication RxNorm <span>optional</span><select id="drug-filter"><option value="">Any medication</option></select></label>
+          <label for="lab-filter">Numeric lab code <span>optional</span><select id="lab-filter"><option value="">Any lab</option></select></label>
+        </div>
+        <div id="lab-criteria" class="lab-criteria" hidden>
+          <label for="lab-unit">Canonical unit<select id="lab-unit"></select></label>
+          <label for="lab-operator">Comparison<select id="lab-operator"><option value="gt">greater than</option><option value="gte">at least</option><option value="lt">less than</option><option value="lte">at most</option><option value="eq">equal to</option></select></label>
+          <label for="lab-threshold">Threshold<input id="lab-threshold" type="number" step="any" value="5.7" min="-1000000" max="1000000" inputmode="decimal"></label>
+        </div>
+        <div class="actions"><button id="run-builder-query" type="submit" disabled>Run aggregate query <span aria-hidden="true">→</span></button><span class="privacy-note">Small cohorts are withheld by the API.</span></div>
+      </form>
+      <div id="catalog-status" class="catalog-status" role="status" aria-live="polite"></div>
+      <div id="builder-result" class="result" role="status" aria-live="polite" hidden></div>
+    </section>
+    <section class="grid"><article class="info"><span class="number">01</span><h3>Calendar-day logic</h3><p>A lab must be dated strictly after the earliest metformin start. A later timestamp on the same day does not qualify.</p></article><article class="info"><span class="number">02</span><h3>Private by design</h3><p>The API returns aggregate results only. Stable pseudonyms support internal linkage and remain sensitive.</p></article><article class="info"><span class="number">03</span><h3>Honest limits</h3><p>A threshold of 10 does not stop overlapping-query disclosure. This prototype exposes only one canonical query.</p></article></section>
+    <footer><span>ClinicalVault · Local prototype</span><a href="/docs">API reference</a></footer>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

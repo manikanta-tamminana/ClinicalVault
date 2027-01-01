@@ -1,0 +1,3 @@
+# Decision 0003: source-profiled laboratory unit registry
+
+The supplied observations file was profiled by code and unit, without retaining source values or patient IDs in the registry. `configs/lab_units.json` records all 155 observed LOINC-like codes and 160 exact unit pairs. Single-unit pairs use identity normalization. For code 10834-0, g/L converts to g/dL by a factor of 0.1. For codes 6768-6, 1742-6, and 1920-8, [iU]/L is treated as equivalent to U/L. For code 33914-3, mL/min is not treated as equivalent to mL/min/{1.73_m2}, so that unit is quarantined. Unknown pairs are also quarantined. Numeric and categorical text values are preserved in separate fields, and only the HbA1c cohort predicate uses numeric percent values.

@@ -1,0 +1,955 @@
+{
+  "source_profile": "Coherent Data Set supplied local CSV, profiled 2027-01-01",
+  "policy": "Exact observed code/unit pairs are listed. Single-unit codes use identity mapping. Verified equivalent units use documented factors. Non-equivalent eGFR unit is quarantined.",
+  "mappings": {
+    "10230-1": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "10480-2": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "10834-0": {
+      "g/L": {
+        "canonical_unit": "g/dL",
+        "factor": 0.1
+      },
+      "g/dL": {
+        "canonical_unit": "g/dL",
+        "factor": 1
+      }
+    },
+    "14959-1": {
+      "mg/g": {
+        "canonical_unit": "mg/g",
+        "factor": 1
+      }
+    },
+    "1742-6": {
+      "U/L": {
+        "canonical_unit": "U/L",
+        "factor": 1
+      },
+      "[iU]/L": {
+        "canonical_unit": "U/L",
+        "factor": 1
+      }
+    },
+    "1751-7": {
+      "g/dL": {
+        "canonical_unit": "g/dL",
+        "factor": 1
+      }
+    },
+    "17861-6": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "18262-6": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "19123-9": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "1920-8": {
+      "U/L": {
+        "canonical_unit": "U/L",
+        "factor": 1
+      },
+      "[iU]/L": {
+        "canonical_unit": "U/L",
+        "factor": 1
+      }
+    },
+    "1975-2": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "19926-5": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "2028-9": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "20454-5": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "20505-4": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "20565-8": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "20570-8": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "2069-3": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "2075-0": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "2085-9": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "2093-3": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "21000-5": {
+      "fL": {
+        "canonical_unit": "fL",
+        "factor": 1
+      }
+    },
+    "2160-0": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "21905-5": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "21906-3": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "21907-1": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "21908-9": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "21924-6": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "2276-4": {
+      "ug/L": {
+        "canonical_unit": "ug/L",
+        "factor": 1
+      }
+    },
+    "2339-0": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "2345-7": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "2498-4": {
+      "ug/dL": {
+        "canonical_unit": "ug/dL",
+        "factor": 1
+      }
+    },
+    "2500-7": {
+      "ug/dL": {
+        "canonical_unit": "ug/dL",
+        "factor": 1
+      }
+    },
+    "2502-3": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "2514-8": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "25428-4": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "2571-8": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "26453-1": {
+      "10*6/uL": {
+        "canonical_unit": "10*6/uL",
+        "factor": 1
+      }
+    },
+    "26464-8": {
+      "K/uL": {
+        "canonical_unit": "K/uL",
+        "factor": 1
+      }
+    },
+    "26515-7": {
+      "K/uL": {
+        "canonical_unit": "K/uL",
+        "factor": 1
+      }
+    },
+    "2708-6": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "2823-3": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "28245-9": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "2857-1": {
+      "ng/mL": {
+        "canonical_unit": "ng/mL",
+        "factor": 1
+      }
+    },
+    "2885-2": {
+      "g/dL": {
+        "canonical_unit": "g/dL",
+        "factor": 1
+      }
+    },
+    "29303009": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "29463-7": {
+      "kg": {
+        "canonical_unit": "kg",
+        "factor": 1
+      }
+    },
+    "2947-0": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "2951-2": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "3016-3": {
+      "m[IU]/L": {
+        "canonical_unit": "m[IU]/L",
+        "factor": 1
+      }
+    },
+    "3024-7": {
+      "ng/dl": {
+        "canonical_unit": "ng/dl",
+        "factor": 1
+      }
+    },
+    "30385-9": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "30428-7": {
+      "fL": {
+        "canonical_unit": "fL",
+        "factor": 1
+      }
+    },
+    "3094-0": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "32167-9": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "32207-3": {
+      "fL": {
+        "canonical_unit": "fL",
+        "factor": 1
+      }
+    },
+    "32465-7": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "32623-1": {
+      "fL": {
+        "canonical_unit": "fL",
+        "factor": 1
+      }
+    },
+    "33037-3": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "33728-7": {
+      "cm": {
+        "canonical_unit": "cm",
+        "factor": 1
+      }
+    },
+    "33756-8": {
+      "mm": {
+        "canonical_unit": "mm",
+        "factor": 1
+      }
+    },
+    "33762-6": {
+      "pg/mL": {
+        "canonical_unit": "pg/mL",
+        "factor": 1
+      }
+    },
+    "33914-3": {
+      "mL/min/{1.73_m2}": {
+        "canonical_unit": "mL/min/{1.73_m2}",
+        "factor": 1
+      },
+      "mL/min": {
+        "reason": "INCOMPATIBLE_UNIT"
+      }
+    },
+    "38265-5": {
+      "{T-score}": {
+        "canonical_unit": "{T-score}",
+        "factor": 1
+      }
+    },
+    "38483-4": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "39156-5": {
+      "kg/m2": {
+        "canonical_unit": "kg/m2",
+        "factor": 1
+      }
+    },
+    "417181009": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "42719-5": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "44667-4": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "4544-3": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "4548-4": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "46240-8": {
+      "{count}": {
+        "canonical_unit": "{count}",
+        "factor": 1
+      }
+    },
+    "46288-7": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "49765-1": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "55277-8": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "5767-9": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "5770-3": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "5778-6": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "57905-2": {
+      "ng/mL": {
+        "canonical_unit": "ng/mL",
+        "factor": 1
+      }
+    },
+    "5792-7": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "5794-3": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "5797-6": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "5799-2": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "5802-4": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "5803-2": {
+      "pH": {
+        "canonical_unit": "pH",
+        "factor": 1
+      }
+    },
+    "5804-0": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "5811-5": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "59557-9": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "59576-9": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "6075-6": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6082-2": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6085-5": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6095-4": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6106-9": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6158-0": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6189-5": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6206-7": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6246-3": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6248-9": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6273-7": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6276-0": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6298-4": {
+      "mmol/L": {
+        "canonical_unit": "mmol/L",
+        "factor": 1
+      }
+    },
+    "6299-2": {
+      "mg/dL": {
+        "canonical_unit": "mg/dL",
+        "factor": 1
+      }
+    },
+    "63513-6": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "66519-0": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "66524-0": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "66529-9": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "66534-9": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "6690-2": {
+      "10*3/uL": {
+        "canonical_unit": "10*3/uL",
+        "factor": 1
+      }
+    },
+    "6768-6": {
+      "U/L": {
+        "canonical_unit": "U/L",
+        "factor": 1
+      },
+      "[iU]/L": {
+        "canonical_unit": "U/L",
+        "factor": 1
+      }
+    },
+    "6833-8": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "6844-5": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "69453-9": {
+      "null": {
+        "canonical_unit": "null",
+        "factor": 1
+      }
+    },
+    "718-7": {
+      "g/dL": {
+        "canonical_unit": "g/dL",
+        "factor": 1
+      }
+    },
+    "71802-3": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "71970-8": {
+      "units": {
+        "canonical_unit": "units",
+        "factor": 1
+      }
+    },
+    "71972-4": {
+      "units": {
+        "canonical_unit": "units",
+        "factor": 1
+      }
+    },
+    "72106-8": {
+      "{score}": {
+        "canonical_unit": "{score}",
+        "factor": 1
+      }
+    },
+    "72166-2": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "72514-3": {
+      "{score}": {
+        "canonical_unit": "{score}",
+        "factor": 1
+      }
+    },
+    "7258-7": {
+      "kU/L": {
+        "canonical_unit": "kU/L",
+        "factor": 1
+      }
+    },
+    "74006-8": {
+      "kg": {
+        "canonical_unit": "kg",
+        "factor": 1
+      }
+    },
+    "75325-1": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "75443-2": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "76690-7": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "77606-2": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "777-3": {
+      "10*3/uL": {
+        "canonical_unit": "10*3/uL",
+        "factor": 1
+      }
+    },
+    "785-6": {
+      "pg": {
+        "canonical_unit": "pg",
+        "factor": 1
+      }
+    },
+    "786-4": {
+      "g/dL": {
+        "canonical_unit": "g/dL",
+        "factor": 1
+      }
+    },
+    "787-2": {
+      "fL": {
+        "canonical_unit": "fL",
+        "factor": 1
+      }
+    },
+    "788-0": {
+      "%": {
+        "canonical_unit": "%",
+        "factor": 1
+      }
+    },
+    "789-8": {
+      "10*6/uL": {
+        "canonical_unit": "10*6/uL",
+        "factor": 1
+      }
+    },
+    "80271-0": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "8302-2": {
+      "cm": {
+        "canonical_unit": "cm",
+        "factor": 1
+      }
+    },
+    "8310-5": {
+      "Cel": {
+        "canonical_unit": "Cel",
+        "factor": 1
+      }
+    },
+    "84215-3": {
+      "{nominal}": {
+        "canonical_unit": "{nominal}",
+        "factor": 1
+      }
+    },
+    "8462-4": {
+      "mm[Hg]": {
+        "canonical_unit": "mm[Hg]",
+        "factor": 1
+      }
+    },
+    "8480-6": {
+      "mm[Hg]": {
+        "canonical_unit": "mm[Hg]",
+        "factor": 1
+      }
+    },
+    "85318-4": {
+      "ratio": {
+        "canonical_unit": "ratio",
+        "factor": 1
+      }
+    },
+    "85319-2": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "85337-4": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "85339-0": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "85343-2": {
+      "{#}": {
+        "canonical_unit": "{#}",
+        "factor": 1
+      }
+    },
+    "85344-0": {
+      "{#}": {
+        "canonical_unit": "{#}",
+        "factor": 1
+      }
+    },
+    "85352-3": {
+      "{#}": {
+        "canonical_unit": "{#}",
+        "factor": 1
+      }
+    },
+    "88020-3": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "88021-1": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "88040-1": {
+      "": {
+        "canonical_unit": "",
+        "factor": 1
+      }
+    },
+    "8867-4": {
+      "/min": {
+        "canonical_unit": "/min",
+        "factor": 1
+      }
+    },
+    "89579-7": {
+      "pg/mL": {
+        "canonical_unit": "pg/mL",
+        "factor": 1
+      }
+    },
+    "9279-1": {
+      "/min": {
+        "canonical_unit": "/min",
+        "factor": 1
+      }
+    },
+    "9843-4": {
+      "cm": {
+        "canonical_unit": "cm",
+        "factor": 1
+      }
+    },
+    "DALY": {
+      "a": {
+        "canonical_unit": "a",
+        "factor": 1
+      }
+    },
+    "QALY": {
+      "a": {
+        "canonical_unit": "a",
+        "factor": 1
+      }
+    },
+    "QOLS": {
+      "{score}": {
+        "canonical_unit": "{score}",
+        "factor": 1
+      }
+    }
+  }
+}
