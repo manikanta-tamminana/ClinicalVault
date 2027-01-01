@@ -60,6 +60,8 @@ make licenses
 
 The suite includes unit, API, integration, and real-browser Playwright checks using generated fixtures. CI also builds and smoke-tests a Docker image with generated data. `uv.lock` pins the resolved dependency graph. Current local verification and full-data row accounting are summarized in [testing status](docs/testing.md) and [requirements matrix](docs/requirements-matrix.md).
 
-## Attribution and license
+## Repository and attribution
+
+Source repository: [github.com/manikanta-tamminana/ClinicalVault](https://github.com/manikanta-tamminana/ClinicalVault). The default branch is protected by CI checks for the locked test suite, audits, and a synthetic-data Docker smoke test.
 
 The dataset attribution is documented in [docs/attribution.md](docs/attribution.md). Project code is MIT licensed in [LICENSE](LICENSE). The source dataset is synthetic and is not included in this repository.

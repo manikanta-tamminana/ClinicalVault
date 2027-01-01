@@ -14,4 +14,4 @@
 | Bad-input demonstration | Implemented | Synthetic orphan, invalid date, unsupported unit; safe reason codes only |
 | Dependency lock and audits | Implemented and locally verified | `uv.lock`, pip-audit, dependency license check, repository secret/data scan |
 | Docker / clean-stack E2E | Locally verified with synthetic fixture | Local image built, container ingested generated data, health endpoint passed, and canonical result returned 11; hosted Actions remains pending |
-| GitHub repository, branches, PRs, CI | Pending | Must verify authenticated account/email, publish after final clean-content scan, then inspect Actions run |
+| GitHub repository, branches, PRs, CI | Implemented and verified | Public repository published; CI PR #1 merged; push, PR, and post-merge `main` Actions runs passed |
