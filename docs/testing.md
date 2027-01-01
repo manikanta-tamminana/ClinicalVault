@@ -22,4 +22,4 @@ Full-data totals, disposition reconciliation, privacy checks, independent result
 
 ## Docker and CI
 
-The GitHub Actions workflow is configured to install locked dependencies and Chromium, run tests and audits, and build and smoke-test the Docker workflow with only generated fixture data. A local Docker image build and generated-data smoke test passed. A hosted Actions result is still pending verification. Do not interpret configuration as a passing remote run.
+The GitHub Actions workflow is configured to install locked dependencies and Chromium, run tests and audits, and build and smoke-test the Docker workflow with only generated fixture data. A local Docker image build and generated-data smoke test passed. The CI workflow passed on the PR, branch push, and merged `main` commit. It runs locked tests, audits, and the synthetic-data Docker smoke test. The workflow emits a non-blocking Node.js 20 deprecation annotation from the pinned third-party action versions.
